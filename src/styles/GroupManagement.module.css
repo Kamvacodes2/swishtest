@@ -1,0 +1,110 @@
+.groupManagement {
+  padding: 1.5rem;
+}
+
+.groupManagement h1 {
+  font-size: 2.5rem;
+  color: var(--color-black);
+  margin-bottom: 2rem;
+}
+
+.addGroupSection, .groupsListSection {
+  background-color: var(--color-white);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+}
+
+.addGroupSection h2, .groupsListSection h2 {
+  font-size: 1.8rem;
+  color: var(--color-black);
+  margin-bottom: 1.5rem;
+}
+
+.addGroupForm {
+  display: flex;
+  gap: 1rem;
+}
+
+.groupInput {
+  flex: 1;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.groupInput:focus {
+  outline: none;
+  border-color: var(--color-green);
+  box-shadow: 0 0 0 3px rgba(var(--color-green-rgb), 0.2);
+}
+
+.addButton {
+  background-color: var(--color-green);
+  color: var(--color-white);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.addButton:hover {
+  background-color: #4CAF50;
+}
+
+.groupsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.groupCard {
+  background-color: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.groupCard h3 {
+  font-size: 1.4rem;
+  color: var(--color-black);
+  margin-bottom: 0.5rem;
+}
+
+.groupCard p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 0.3rem;
+}
+
+.errorMessage {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .groupManagement h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .addGroupForm {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .groupInput, .addButton {
+    width: 100%;
+  }
+
+  .groupsGrid {
+    grid-template-columns: 1fr;
+  }
+}

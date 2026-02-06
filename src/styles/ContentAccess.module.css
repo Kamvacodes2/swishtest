@@ -1,0 +1,90 @@
+.contentAccess {
+  padding: 1.5rem;
+}
+
+.contentAccess h1 {
+  font-size: 2.5rem;
+  color: var(--color-black);
+  margin-bottom: 2rem;
+}
+
+.experienceContentSection {
+  background-color: var(--color-white);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+}
+
+.experienceContentSection h2 {
+  font-size: 1.8rem;
+  color: var(--color-black);
+  margin-bottom: 1.5rem;
+}
+
+.experiencesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.experienceCard {
+  background-color: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.experienceCard h3 {
+  font-size: 1.4rem;
+  color: var(--color-black);
+  margin-bottom: 0.5rem;
+}
+
+.experienceCard p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 1rem;
+  flex-grow: 1; /* Pushes links to the bottom */
+}
+
+.contentLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed #eee;
+}
+
+.contentLinks a {
+  color: var(--color-green);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.contentLinks a:hover {
+  color: #4CAF50;
+  text-decoration: underline;
+}
+
+.errorMessage {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contentAccess h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .experiencesGrid {
+    grid-template-columns: 1fr;
+  }
+}

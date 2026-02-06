@@ -1,0 +1,108 @@
+.authContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - var(--header-height) - var(--footer-height)); /* Adjust for header/footer */
+  padding: 2rem;
+  background-color: #f0f8f0; /* Light background */
+}
+
+.authCard {
+  background-color: var(--color-white);
+  padding: 3rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.authCard h2 {
+  font-size: 2.2rem;
+  color: var(--color-black);
+  margin-bottom: 2rem;
+}
+
+.authForm .formGroup {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.authForm label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+  font-size: 1rem;
+}
+
+.authForm input[type="text"],
+.authForm input[type="password"] {
+  width: 100%;
+  padding: 0.9rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  box-sizing: border-box; /* Include padding in width */
+}
+
+.authForm input[type="text"]:focus,
+.authForm input[type="password"]:focus {
+  outline: none;
+  border-color: var(--color-green);
+  box-shadow: 0 0 0 3px rgba(var(--color-green-rgb), 0.2);
+}
+
+.errorMessage {
+  color: #d9534f; /* Red for errors */
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.submitButton {
+  background-color: var(--color-green);
+  color: var(--color-white);
+  border: none;
+  padding: 1rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.submitButton:hover {
+  background-color: #4CAF50; /* Slightly darker green */
+}
+
+.authLink {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.authLink a {
+  color: var(--color-green);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.authLink a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .authContainer {
+    padding: 1rem;
+  }
+
+  .authCard {
+    padding: 2rem;
+  }
+
+  .authCard h2 {
+    font-size: 1.8rem;
+  }
+}

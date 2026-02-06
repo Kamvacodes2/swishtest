@@ -1,0 +1,54 @@
+.featuredExperiences {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+.featuredExperiences h2 {
+  font-size: 2.8rem;
+  margin-bottom: 3rem;
+  color: var(--color-black);
+}
+
+.cardsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto 3rem auto;
+}
+
+.cta {
+  margin-top: 3rem;
+}
+
+.viewAllButton {
+  background-color: var(--color-accent);
+  color: var(--color-black);
+  padding: 1rem 2.5rem;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.viewAllButton:hover {
+  background-color: #5bc0de;
+  transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .featuredExperiences h2 {
+    font-size: 2.2rem;
+  }
+
+  .cardsContainer {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}

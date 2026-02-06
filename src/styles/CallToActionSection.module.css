@@ -1,0 +1,65 @@
+.ctaSection {
+  background: linear-gradient(45deg, var(--color-green), var(--color-accent));
+  color: var(--color-white);
+  padding: 5rem 2rem;
+  text-align: center;
+  margin-top: 4rem;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.ctaSection h2 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.ctaSection p {
+  font-size: 1.3rem;
+  margin-bottom: 2.5rem;
+  opacity: 0.9;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ctaButton {
+  display: inline-block;
+  background-color: var(--color-white);
+  color: var(--color-black);
+  padding: 1.2rem 3rem;
+  border-radius: 8px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.ctaButton:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .ctaSection {
+    padding: 3rem 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .ctaSection h2 {
+    font-size: 2.2rem;
+  }
+
+  .ctaSection p {
+    font-size: 1.1rem;
+  }
+
+  .ctaButton {
+    padding: 1rem 2.5rem;
+    font-size: 1.2rem;
+  }
+}

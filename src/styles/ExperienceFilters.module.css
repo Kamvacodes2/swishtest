@@ -1,0 +1,82 @@
+.filtersContainer {
+  padding: 1rem;
+  background-color: #fefefe;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.filtersContainer h2 {
+  font-size: 1.8rem;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: var(--color-black);
+  text-align: center;
+}
+
+.filterGroup {
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1.5rem;
+}
+
+.filterGroup:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.filterGroup h3 {
+  font-size: 1.2rem;
+  color: var(--color-black);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.7rem;
+  font-size: 1rem;
+  color: #555;
+  cursor: pointer;
+}
+
+.checkboxLabel input[type="checkbox"] {
+  margin-right: 0.8rem;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-green); /* Checkbox color */
+}
+
+.clearFiltersButton {
+  background-color: var(--color-accent);
+  color: var(--color-black);
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  margin-top: 1.5rem;
+}
+
+.clearFiltersButton:hover {
+  background-color: #5bc0de;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .filtersContainer {
+    padding: 1rem;
+  }
+
+  .filtersContainer h2 {
+    font-size: 1.5rem;
+  }
+
+  .filterGroup h3 {
+    font-size: 1.1rem;
+  }
+}

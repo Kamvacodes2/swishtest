@@ -1,0 +1,11 @@
+.publicLayout {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.publicMain {
+  flex-grow: 1; /* Allows main content to expand and push footer down */
+  width: 100%;
+}

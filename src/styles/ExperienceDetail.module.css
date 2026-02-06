@@ -1,0 +1,178 @@
+.experienceDetail {
+  margin-bottom: 4rem; /* Space before footer */
+}
+
+.heroSection {
+  position: relative;
+  height: 400px; /* Adjust as needed */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.heroSection::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5); /* Overlay for readability */
+  z-index: 1;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 2rem;
+}
+
+.heroContent h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.heroContent p {
+  font-size: 1.5rem;
+  opacity: 0.9;
+}
+
+.contentWrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.overview, .detailsSections, .pricingSection {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.overview h2, .detailsSections h2, .pricingSection h2 {
+  font-size: 2.2rem;
+  color: var(--color-black);
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.detailsSections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.detailBlock {
+  background-color: var(--color-white);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+}
+
+.detailBlock h3 {
+  font-size: 1.4rem;
+  color: var(--color-green);
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.detailBlock ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.detailBlock ul li {
+  margin-bottom: 0.5rem;
+  color: #555;
+  font-size: 1rem;
+  position: relative;
+  padding-left: 20px;
+}
+
+.detailBlock ul li::before {
+  content: '✔'; /* Checkmark */
+  color: var(--color-green);
+  position: absolute;
+  left: 0;
+}
+
+.pricingSection {
+  text-align: center;
+}
+
+.priceInfo {
+  font-size: 1.3rem;
+  color: #444;
+  margin-bottom: 2rem;
+}
+
+.bookingCtaButton {
+  background-color: var(--color-accent);
+  color: var(--color-black);
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.bookingCtaButton:hover {
+  background-color: #5bc0de;
+  transform: translateY(-2px);
+}
+
+.errorMessage {
+  color: red;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .heroSection {
+    height: 300px;
+  }
+
+  .heroContent h1 {
+    font-size: 2.5rem;
+  }
+
+  .heroContent p {
+    font-size: 1.2rem;
+  }
+
+  .contentWrapper {
+    padding: 0 1rem;
+  }
+
+  .overview, .detailsSections, .pricingSection {
+    padding: 1.5rem;
+  }
+
+  .overview h2, .detailsSections h2, .pricingSection h2 {
+    font-size: 1.8rem;
+  }
+
+  .detailsSections {
+    grid-template-columns: 1fr;
+  }
+
+  .bookingCtaButton {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+}

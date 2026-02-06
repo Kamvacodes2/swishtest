@@ -1,0 +1,159 @@
+.header {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  width: 100%; /* Ensure full width background */
+  padding: 0; /* Remove horizontal padding here */
+}
+
+.headerContent { /* New class for inner content */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px; /* Max width for content */
+  margin: 0 auto;   /* Center content */
+  padding: 1rem 2rem; /* Add padding here */
+  width: 100%; /* Ensure content wrapper takes available width within max-width */
+  box-sizing: border-box; /* Include padding in width calculation */
+}
+
+.header a {
+  color: var(--color-white);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.logo a {
+  font-size: 1.8rem;
+  color: var(--color-green); /* Using green for the logo */
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav ul li {
+  position: relative;
+}
+
+.nav ul li a {
+  padding: 0.5rem 0;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem; /* Space between text and arrow */
+}
+
+.nav ul li a:hover {
+  color: var(--color-accent);
+}
+
+.arrow {
+  font-size: 0.7rem;
+  transform: translateY(1px); /* Align arrow vertically */
+  transition: transform 0.2s ease;
+}
+
+.dropdown:hover .arrow {
+  transform: translateY(1px) rotate(180deg); /* Rotate arrow on hover */
+}
+
+.dropdownContent { /* Corrected from dropdown-content to match JSX */
+  display: none;
+  position: absolute;
+  background-color: var(--color-black);
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 10; /* Higher z-index to ensure it's above other content */
+  border-top: 2px solid var(--color-green);
+  left: 0;
+  padding-top: 10px;
+  border-radius: 0 0 5px 5px;
+  overflow: hidden;
+}
+
+.dropdown:hover .dropdownContent { /* Corrected from dropdown-content to match JSX */
+  display: block;
+}
+
+.dropdownContent a {
+  color: var(--color-white);
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  font-weight: normal;
+}
+
+.dropdownContent a:hover {
+  background-color: var(--color-green);
+  color: var(--color-black);
+}
+
+.authButtons a {
+  padding: 0.75rem 1.25rem;
+  border-radius: 5px;
+  margin-left: 1rem;
+}
+
+.loginButton {
+  background-color: transparent;
+  border: 1px solid var(--color-white);
+  color: var(--color-white); /* Ensure color is white for subtle login */
+}
+
+.loginButton:hover {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+.registerButton {
+  background-color: var(--color-accent);
+  color: var(--color-black);
+  border: none; /* Ensure no border */
+}
+
+.registerButton:hover {
+  background-color: var(--color-green);
+  color: var(--color-white); /* Change text color on hover for register */
+}
+
+/* Basic mobile responsiveness */
+@media (max-width: 768px) {
+  .headerContent {
+    flex-wrap: wrap; /* Allow content to wrap on small screens */
+    justify-content: center;
+    padding: 1rem; /* Adjust padding for mobile */
+  }
+
+  .nav {
+    display: none; /* Hide nav links on small screens, will implement hamburger menu later */
+    order: 3; /* Push nav to bottom if visible */
+    width: 100%;
+  }
+
+  .authButtons {
+    margin-left: 0; /* Remove margin-left on mobile */
+    margin-top: 1rem; /* Add some spacing */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .authButtons a {
+    flex: 1;
+    text-align: center;
+    margin: 0 0.5rem; /* Space between buttons */
+  }
+
+  .logo {
+    order: 1;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+}

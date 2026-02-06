@@ -1,0 +1,94 @@
+.dashboardOverview {
+  padding: 1.5rem;
+}
+
+.dashboardOverview h1 {
+  font-size: 2.5rem;
+  color: var(--color-black);
+  margin-bottom: 2rem;
+}
+
+.widgetsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.widgetCard {
+  background-color: var(--color-white);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.widgetCard h3 {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.metric {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--color-green);
+}
+
+.feedbackSection h2 {
+  font-size: 2rem;
+  color: var(--color-black);
+  margin-bottom: 1.5rem;
+}
+
+.feedbackList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.feedbackCard {
+  background-color: var(--color-white);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.feedbackComment {
+  font-style: italic;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.feedbackAuthor {
+  font-weight: bold;
+  color: #777;
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+.errorMessage {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .dashboardOverview h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .widgetsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .feedbackSection h2 {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .feedbackList {
+    grid-template-columns: 1fr;
+  }
+}
